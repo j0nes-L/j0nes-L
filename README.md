@@ -1,7 +1,7 @@
 <div align="center">
 <h1>Heyho! 🗿</h1>
-My name is <b>Jonas</b>! I'm a XR Developer from Germany.<br>
-I love to develop immersive and efficient spatial experiences.<br>
+Heyho! I'm <b>Jonas</b> - a software developer from Germany! I build XR applications and, just as much, the software around them: <br>
+Web interfaces, APIs, Content Management Systems and the Cloud Pipelines they depend on.<br>
 </div>
 <p><br></p>
 <img src="https://github-readme-stats-beta-green-16.vercel.app/api/top-langs/?username=j0nes-L&exclude_repo=github-readme-stats&langs_count=6&hide=shaderlab,hlsl,mathematica&layout=compact&theme=dark&card_width=485"align="right">
