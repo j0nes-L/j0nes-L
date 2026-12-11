@@ -4,7 +4,7 @@ Heyho! I'm <b>Jonas</b> - a software developer from Germany! I build XR applicat
 web interfaces, APIs, content management systems and the cloud pipelines they depend on.<br>
 </div>
 <p><br></p>
-<img src="https://github-readme-stats-git-master-j0nes-l-projects.vercel.app/api/top-langs/?username=j0nes-L&exclude_repo=github-readme-stats&langs_count=6&hide=shaderlab,hlsl,mathematica&layout=compact&theme=dark&card_width=485"align="right">
+<img src="https://github-readme-stats-eta-orpin-70.vercel.app/api/top-langs/?username=j0nes-L&exclude_repo=github-readme-stats&langs_count=6&hide=shaderlab,hlsl,mathematica&layout=compact&theme=dark&card_width=485"align="right">
 
 ⌨️ &nbsp;My Tech Stack:<br>
 <p align="left">
